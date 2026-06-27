@@ -1,0 +1,7 @@
+services:
+  pccc-tem:
+    build: .
+    container_name: pccc-tem
+    ports:
+      - "80:80"
+    restart: unless-stopped
